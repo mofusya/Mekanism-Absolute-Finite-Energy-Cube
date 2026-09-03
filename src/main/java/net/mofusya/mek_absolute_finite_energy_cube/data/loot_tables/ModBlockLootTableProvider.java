@@ -1,4 +1,4 @@
-package net.mofusya.examplemod.data.loot_tables;
+package net.mofusya.mek_absolute_finite_energy_cube.data.loot_tables;
 
 import net.minecraft.data.loot.BlockLootSubProvider;
 import net.minecraft.world.flag.FeatureFlags;

@@ -1,0 +1,19 @@
+{
+  "type": "crafting_shaped",
+  "pattern": [
+    " P ",
+    "P#P",
+    " P "
+  ],
+  "key": {
+    "P": {
+      "item": "mekanism:pellet_polonium"
+    },
+    "#": {
+      "item": "mekanism:ultimate_energy_cube"
+    }
+  },
+  "result": {
+    "item": "mek_absolute_finite_energy_cube:absolute_finite_energy_cube"
+  }
+}

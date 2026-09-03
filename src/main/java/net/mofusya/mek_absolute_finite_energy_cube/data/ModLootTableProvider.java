@@ -1,9 +1,9 @@
-package net.mofusya.examplemod.data;
+package net.mofusya.mek_absolute_finite_energy_cube.data;
 
 import net.minecraft.data.PackOutput;
 import net.minecraft.data.loot.LootTableProvider;
 import net.minecraft.world.level.storage.loot.parameters.LootContextParamSets;
-import net.mofusya.examplemod.data.loot_tables.ModBlockLootTableProvider;
+import net.mofusya.mek_absolute_finite_energy_cube.data.loot_tables.ModBlockLootTableProvider;
 
 import java.util.List;
 import java.util.Set;

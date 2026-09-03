@@ -1,4 +1,4 @@
-package net.mofusya.examplemod.data;
+package net.mofusya.mek_absolute_finite_energy_cube.data;
 
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
@@ -7,7 +7,7 @@ import net.minecraft.world.level.block.Block;
 import net.minecraftforge.common.data.BlockTagsProvider;
 import net.minecraftforge.common.data.ExistingFileHelper;
 import net.minecraftforge.registries.RegistryObject;
-import net.mofusya.examplemod.C;
+import net.mofusya.mek_absolute_finite_energy_cube.C;
 import org.jetbrains.annotations.Nullable;
 
 import java.util.ArrayList;

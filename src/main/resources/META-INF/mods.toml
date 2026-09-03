@@ -18,7 +18,13 @@ description='''${mod_description}'''
 [[dependencies."${mod_id}"]]
     modId="ornatelib"
     mandatory=true
-    versionRange="[1.20.1-alpha0.7b-forge,)"
+    versionRange="[1.20.1-release1.0b-forge,)"
+    ordering="NONE"
+    side="BOTH"
+[[dependencies."${mod_id}"]]
+    modId="mekanism"
+    mandatory=true
+    versionRange="[10,)"
     ordering="NONE"
     side="BOTH"
 [[dependencies."${mod_id}"]]

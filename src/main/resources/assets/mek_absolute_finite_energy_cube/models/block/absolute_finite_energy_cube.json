@@ -1,0 +1,37 @@
+{
+  "parent": "block/block",
+  "render_type": "cutout",
+  "textures": {
+    "layer0": "mekanism:block/ultimate_induction_cell",
+    "layer1": "mek_absolute_finite_energy_cube:block/absolute_finite_energy_cube",
+    "particle": "#layer0"
+  },
+  "elements": [
+    {
+      "from": [0.001, 0.001, 0.001],
+      "to": [15.999, 15.999, 15.999],
+      "color": 3,
+      "faces": {
+        "north": {"texture": "#layer0"},
+        "east": {"texture": "#layer0"},
+        "south": {"texture": "#layer0"},
+        "west": {"texture": "#layer0"},
+        "up": { "texture": "#layer0"},
+        "down": {"texture": "#layer0"}
+      }
+    },
+    {
+      "from": [0, 0, 0],
+      "to": [16, 16, 16],
+      "color": 2,
+      "faces": {
+        "north": {"texture": "#layer1", "tintindex": 0},
+        "east": {"texture": "#layer1", "tintindex": 0},
+        "south": {"texture": "#layer1", "tintindex": 0},
+        "west": {"texture": "#layer1", "tintindex": 0},
+        "up": {"texture": "#layer1", "tintindex": 0},
+        "down": {"texture": "#layer1", "tintindex": 0}
+      }
+    }
+  ]
+}

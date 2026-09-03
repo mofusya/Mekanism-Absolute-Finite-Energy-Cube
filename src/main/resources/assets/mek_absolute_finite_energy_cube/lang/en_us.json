@@ -1,0 +1,8 @@
+{
+  "config.jade.plugin_mek_absolute_finite_energy_cube.absolute_finite_energy_cube": "Absolute Finite Energy Cube",
+
+  "block.mek_absolute_finite_energy_cube.absolute_finite_energy_cube": "Absolute Finite Energy Cube",
+
+  "gui.mek_absolute_finite_energy_cube.extract": "Extract",
+  "gui.mek_absolute_finite_energy_cube.insert": "Insert"
+}
