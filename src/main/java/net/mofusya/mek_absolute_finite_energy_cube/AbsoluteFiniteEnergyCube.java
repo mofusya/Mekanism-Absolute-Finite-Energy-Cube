@@ -10,6 +10,7 @@ import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
 import net.mofusya.mek_absolute_finite_energy_cube.blocks.AfecBlockEntityTypes;
 import net.mofusya.mek_absolute_finite_energy_cube.blocks.AfecBlocks;
+import net.mofusya.mek_absolute_finite_energy_cube.items.AfecCreativeTabs;
 import net.mofusya.mek_absolute_finite_energy_cube.network.AfecPackets;
 import net.mofusya.mek_absolute_finite_energy_cube.screens.AfecMenuTypes;
 import net.mofusya.ornatelib.lang.UnLong;
@@ -36,6 +37,7 @@ public class AbsoluteFiniteEnergyCube
         AfecBlockEntityTypes.BLOCK_ENTITY_TYPES.register(modEventBus);
         AfecMenuTypes.MENU_TYPES.register(modEventBus);
         AfecPackets.PACKET_REGISTER.register();
+        AfecCreativeTabs.CREATIVE_TABS.register(modEventBus);
 
         MinecraftForge.EVENT_BUS.register(this);
         modEventBus.addListener(this::addCreative);

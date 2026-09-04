@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "mek_absolute_finite_energy_cube:absolute_finite_energy_cube"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "mek_absolute_finite_energy_cube:blocks/absolute_finite_energy_cube"
+}
