@@ -23,10 +23,10 @@ public enum AbsoluteFiniteEnergyCubeBlockProvider implements IBlockComponentProv
         CompoundTag tag = blockAccessor.getServerData();
 
         boolean isShifting = tag.getBoolean(C.IS_SHIFTING);
-        iTooltip.add(AbsoluteFiniteEnergyCube.toComponent(UnLong.createWithoutReverse(Arrays.stream(tag.getLongArray(C.ENERGY_TANK_1)).boxed().toList()), true, !isShifting).append(" / ").append(AbsoluteFiniteEnergyCube.toComponent(UnLong.quadragintillion(), true, !isShifting).append("FE")));
-        iTooltip.add(AbsoluteFiniteEnergyCube.toComponent(UnLong.createWithoutReverse(Arrays.stream(tag.getLongArray(C.ENERGY_TANK_2)).boxed().toList()), true, !isShifting).append(" / ").append(AbsoluteFiniteEnergyCube.toComponent(UnLong.quadragintillion(), true, !isShifting).append("FE")));
-        iTooltip.add(AbsoluteFiniteEnergyCube.toComponent(UnLong.createWithoutReverse(Arrays.stream(tag.getLongArray(C.ENERGY_TANK_3)).boxed().toList()), true, !isShifting).append(" / ").append(AbsoluteFiniteEnergyCube.toComponent(UnLong.quadragintillion(), true, !isShifting).append("FE")));
-        iTooltip.add(AbsoluteFiniteEnergyCube.toComponent(UnLong.createWithoutReverse(Arrays.stream(tag.getLongArray(C.ENERGY_TANK_4)).boxed().toList()), true, !isShifting).append(" / ").append(AbsoluteFiniteEnergyCube.toComponent(UnLong.quadragintillion(), true, !isShifting).append("FE")));
+        iTooltip.add(UnLong.createWithoutReverse(Arrays.stream(tag.getLongArray(C.ENERGY_TANK_1)).boxed().toList()).toComponent(true, !isShifting).append(" / ").append(UnLong.quadragintillion().toComponent(true, !isShifting).append("FE")));
+        iTooltip.add(UnLong.createWithoutReverse(Arrays.stream(tag.getLongArray(C.ENERGY_TANK_2)).boxed().toList()).toComponent(true, !isShifting).append(" / ").append(UnLong.quadragintillion().toComponent(true, !isShifting).append("FE")));
+        iTooltip.add(UnLong.createWithoutReverse(Arrays.stream(tag.getLongArray(C.ENERGY_TANK_3)).boxed().toList()).toComponent(true, !isShifting).append(" / ").append(UnLong.quadragintillion().toComponent(true, !isShifting).append("FE")));
+        iTooltip.add(UnLong.createWithoutReverse(Arrays.stream(tag.getLongArray(C.ENERGY_TANK_4)).boxed().toList()).toComponent(true, !isShifting).append(" / ").append(UnLong.quadragintillion().toComponent(true, !isShifting).append("FE")));
     }
 
     @Override

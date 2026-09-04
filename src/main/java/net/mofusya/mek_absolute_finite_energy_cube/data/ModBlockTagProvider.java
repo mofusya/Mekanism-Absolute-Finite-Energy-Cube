@@ -8,6 +8,7 @@ import net.minecraftforge.common.data.BlockTagsProvider;
 import net.minecraftforge.common.data.ExistingFileHelper;
 import net.minecraftforge.registries.RegistryObject;
 import net.mofusya.mek_absolute_finite_energy_cube.C;
+import net.mofusya.mek_absolute_finite_energy_cube.blocks.AfecBlocks;
 import org.jetbrains.annotations.Nullable;
 
 import java.util.ArrayList;
@@ -22,7 +23,7 @@ public class ModBlockTagProvider extends BlockTagsProvider {
     protected void addTags(HolderLookup.Provider provider) {
         {
             ArrayList<RegistryObject<Block>> registries = new ArrayList<>();
-
+            registries.add(AfecBlocks.ABSOLUTE_FINITE_ENERGY_CUBE);
 
             var tags = this.tag(BlockTags.MINEABLE_WITH_PICKAXE);
             for (RegistryObject<Block> block : registries) {
@@ -32,7 +33,7 @@ public class ModBlockTagProvider extends BlockTagsProvider {
 
         {
             ArrayList<RegistryObject<Block>> registries = new ArrayList<>();
-
+            registries.add(AfecBlocks.ABSOLUTE_FINITE_ENERGY_CUBE);
 
             var tags = this.tag(BlockTags.NEEDS_IRON_TOOL);
             for (RegistryObject<Block> block : registries) {

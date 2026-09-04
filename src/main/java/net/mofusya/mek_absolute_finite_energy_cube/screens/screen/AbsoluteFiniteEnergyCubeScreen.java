@@ -60,7 +60,7 @@ public class AbsoluteFiniteEnergyCubeScreen extends AbstractContainerScreen<Abso
                 UnLong amount = energyHolder.getEnergy();
 
                 guiGraphics.renderTooltip(Minecraft.getInstance().font, List.of(
-                        AbsoluteFiniteEnergyCube.toComponent(amount, true, true).append(" / ").append(AbsoluteFiniteEnergyCube.toComponent(UnLong.quadragintillion(), true, false).append("FE")).withStyle(ChatFormatting.GRAY),
+                        amount.toComponent(true, true).append(" / ").append(UnLong.quadragintillion().toComponent(true, false).append("FE")).withStyle(ChatFormatting.GRAY),
                         Component.empty(),
                         Component.translatable("gui.mek_absolute_finite_energy_cube.insert").withStyle(ChatFormatting.GRAY).append(Component.literal(": ").withStyle(ChatFormatting.WHITE)).append(Component.literal(String.valueOf(energyHolder.canInsert())).withStyle(ChatFormatting.DARK_GRAY)),
                         Component.translatable("gui.mek_absolute_finite_energy_cube.extract").withStyle(ChatFormatting.GRAY).append(Component.literal(": ").withStyle(ChatFormatting.WHITE)).append(Component.literal(String.valueOf(energyHolder.canExtract())).withStyle(ChatFormatting.DARK_GRAY))
